@@ -1,0 +1,51 @@
+{
+  "name": "@crispmade/pdf-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.crispmade/pdf",
+  "description": "Official zero-dependency MCP server for CrispMade PDF — print-ready PDFs from built-in templates, Markdown, and HTML/CSS via one REST endpoint.",
+  "type": "module",
+  "main": "./src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./client": "./src/client.js"
+  },
+  "bin": {
+    "crispmade-pdf-mcp": "./bin/crispmade-pdf-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/crispmade-pdf-mcp.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "pdf",
+    "pdf-api",
+    "markdown-to-pdf",
+    "html-to-pdf",
+    "invoice-pdf",
+    "crispmade"
+  ],
+  "author": "CrispMade <support@crispmade.com>",
+  "license": "MIT",
+  "homepage": "https://pdf.crispmade.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crispmade/pdf-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/crispmade/pdf-mcp/issues",
+    "email": "support@crispmade.com"
+  }
+}

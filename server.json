@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.crispmade/pdf",
+  "title": "CrispMade PDF",
+  "description": "Generate print-ready PDF invoices, receipts, reports, certificates, Markdown documents, and HTML/CSS layouts via CrispMade PDF API.",
+  "websiteUrl": "https://pdf.crispmade.com",
+  "repository": {
+    "url": "https://github.com/crispmade/pdf-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@crispmade/pdf-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CRISPMADE_PDF_API_KEY",
+          "description": "CrispMade PDF API key (cm_pdf_...) for render_pdf and get_account.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "CRISPMADE_PDF_API_ORIGIN",
+          "description": "Optional CrispMade PDF API origin override (default: https://pdf.crispmade.com).",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
